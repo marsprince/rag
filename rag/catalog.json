@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "scope": "中华人民共和国婚姻家庭相关全国性法律、行政法规及最高人民法院司法解释；当前问答只检索 status=active 的文件。",
+  "sources": [
+    {
+      "id": "civil-code-marriage-family",
+      "file": "婚姻家庭编.md",
+      "title": "中华人民共和国民法典·婚姻家庭编",
+      "issuer": "全国人民代表大会",
+      "document_type": "法律",
+      "effective_from": "2021-01-01",
+      "effective_to": null,
+      "status": "active",
+      "source_url": "https://www.court.gov.cn/zixun/xiangqing/233181.html"
+    },
+    {
+      "id": "civil-code-family-interpretation-1",
+      "file": "最高人民法院关于适用《民法典》婚姻家庭编的解释（一）(2020-12-29).md",
+      "title": "最高人民法院关于适用《中华人民共和国民法典》婚姻家庭编的解释（一）",
+      "issuer": "最高人民法院",
+      "document_type": "司法解释",
+      "document_number": "法释〔2020〕22号",
+      "effective_from": "2021-01-01",
+      "effective_to": null,
+      "status": "active",
+      "source_url": "https://www.court.gov.cn/zixun/xiangqing/282071.html"
+    },
+    {
+      "id": "civil-code-family-interpretation-2",
+      "file": "最高人民法院关于适用《民法典》婚姻家庭编的解释（二）(2025-01-15).md",
+      "title": "最高人民法院关于适用《中华人民共和国民法典》婚姻家庭编的解释（二）",
+      "issuer": "最高人民法院",
+      "document_type": "司法解释",
+      "document_number": "法释〔2025〕1号",
+      "effective_from": "2025-02-01",
+      "effective_to": null,
+      "status": "active",
+      "source_url": "https://www.court.gov.cn/zixun/xiangqing/452771.html"
+    },
+    {
+      "id": "bride-price-interpretation",
+      "file": "最高人民法院关于审理涉彩礼纠纷案件适用法律若干问题的规定(2024-01-18).md",
+      "title": "最高人民法院关于审理涉彩礼纠纷案件适用法律若干问题的规定",
+      "issuer": "最高人民法院",
+      "document_type": "司法解释",
+      "document_number": "法释〔2024〕1号",
+      "effective_from": "2024-02-01",
+      "effective_to": null,
+      "status": "active",
+      "source_url": "https://www.court.gov.cn/zixun/xiangqing/423442.html"
+    },
+    {
+      "id": "marriage-registration-regulation",
+      "file": "婚姻登记条例(2025-04-06).md",
+      "title": "婚姻登记条例",
+      "issuer": "国务院",
+      "document_type": "行政法规",
+      "document_number": "国务院令第804号",
+      "effective_from": "2025-05-10",
+      "effective_to": null,
+      "status": "active",
+      "source_url": "https://www.mee.gov.cn/zcwj/gwywj/202504/t20250410_1113983.shtml"
+    },
+    {
+      "id": "anti-domestic-violence-law",
+      "file": "中华人民共和国反家庭暴力法(2015-12-27).md",
+      "title": "中华人民共和国反家庭暴力法",
+      "issuer": "全国人民代表大会常务委员会",
+      "document_type": "法律",
+      "document_number": "中华人民共和国主席令第三十七号",
+      "effective_from": "2016-03-01",
+      "effective_to": null,
+      "status": "active",
+      "source_url": "https://www.spp.gov.cn/zdgz/201512/t20151228_109929.shtml"
+    },
+    {
+      "id": "former-marriage-law-interpretation-1",
+      "file": "最高人民法院关于适用《婚姻法》若干问题的解释（一）(2001-12-24).md",
+      "title": "最高人民法院关于适用《中华人民共和国婚姻法》若干问题的解释（一）",
+      "issuer": "最高人民法院",
+      "document_type": "司法解释（历史）",
+      "effective_from": "2001-12-27",
+      "effective_to": "2020-12-31",
+      "status": "historical_repealed",
+      "source_url": "https://www.court.gov.cn/fabu/xiangqing/282061.html",
+      "status_note": "随民法典实施相关清理决定废止；保留原文供历史检索。"
+    },
+    {
+      "id": "former-marriage-law-interpretation-2",
+      "file": "最高人民法院关于适用《婚姻法》若干问题的解释（二）(2003-12-25).md",
+      "title": "最高人民法院关于适用《中华人民共和国婚姻法》若干问题的解释（二）",
+      "issuer": "最高人民法院",
+      "document_type": "司法解释（历史）",
+      "effective_from": "2004-04-01",
+      "effective_to": "2020-12-31",
+      "status": "historical_repealed",
+      "source_url": "https://www.court.gov.cn/fabu/xiangqing/282061.html",
+      "status_note": "随民法典实施相关清理决定废止；保留原文供历史检索。"
+    },
+    {
+      "id": "former-marriage-law-interpretation-2-supplement",
+      "file": "最高人民法院关于适用《婚姻法》若干问题的解释（二）的补充规定(2017-02-28).md",
+      "title": "最高人民法院关于适用《中华人民共和国婚姻法》若干问题的解释（二）的补充规定",
+      "issuer": "最高人民法院",
+      "document_type": "司法解释（历史）",
+      "effective_from": "2017-03-01",
+      "effective_to": "2020-12-31",
+      "status": "historical_repealed",
+      "source_url": "https://www.court.gov.cn/fabu/xiangqing/282061.html",
+      "status_note": "随民法典实施相关清理决定废止；文件含旧解释（二）全文，存在重复。"
+    },
+    {
+      "id": "former-marriage-law-interpretation-3",
+      "file": "最高人民法院关于适用《婚姻法》若干问题的解释（三）(2011-08-09).md",
+      "title": "最高人民法院关于适用《中华人民共和国婚姻法》若干问题的解释（三）",
+      "issuer": "最高人民法院",
+      "document_type": "司法解释（历史）",
+      "effective_from": "2011-08-13",
+      "effective_to": "2020-12-31",
+      "status": "historical_repealed",
+      "source_url": "https://www.court.gov.cn/fabu/xiangqing/282061.html",
+      "status_note": "随民法典实施相关清理决定废止；保留原文供历史检索。"
+    }
+  ]
+}
